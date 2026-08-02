@@ -1,0 +1,54 @@
+{
+  "class_balance": {
+    "1": 0.81,
+    "0": 0.19
+  },
+  "logistic_regression": {
+    "accuracy": 0.8433,
+    "roc_auc": 0.9351,
+    "precision_0": 0.5561,
+    "recall_0": 0.8684,
+    "f1_0": 0.678,
+    "precision_1": 0.9645,
+    "recall_1": 0.8374,
+    "f1_1": 0.8965,
+    "confusion_matrix": [
+      [
+        1650,
+        250
+      ],
+      [
+        1317,
+        6783
+      ]
+    ]
+  },
+  "xgboost": {
+    "accuracy": 1.0,
+    "roc_auc": 1.0,
+    "precision_0": 1.0,
+    "recall_0": 1.0,
+    "f1_0": 1.0,
+    "precision_1": 1.0,
+    "recall_1": 1.0,
+    "f1_1": 1.0,
+    "confusion_matrix": [
+      [
+        1900,
+        0
+      ],
+      [
+        0,
+        8100
+      ]
+    ]
+  },
+  "xgboost_best_params": {
+    "subsample": 0.7,
+    "scale_pos_weight": 1.0,
+    "n_estimators": 500,
+    "max_depth": 5,
+    "learning_rate": 0.01,
+    "colsample_bytree": 0.8
+  }
+}

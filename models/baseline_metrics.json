@@ -1,0 +1,30 @@
+{
+  "accuracy": 0.8433,
+  "roc_auc": 0.9351,
+  "class_balance": {
+    "1": 0.81,
+    "0": 0.19
+  },
+  "top_features": {
+    "Reported_Issues": 2.1969,
+    "Brake_Condition": 1.5966,
+    "Battery_Status": 1.5733,
+    "Maintenance_History": 0.825,
+    "Service_History": 0.4936,
+    "Accident_History": 0.3511,
+    "Vehicle_Model_Car": 0.0426,
+    "Vehicle_Model_Motorcycle": 0.0318,
+    "Tire_Condition": 0.0312,
+    "Vehicle_Model_Truck": 0.0206
+  },
+  "confusion_matrix": [
+    [
+      1650,
+      250
+    ],
+    [
+      1317,
+      6783
+    ]
+  ]
+}
